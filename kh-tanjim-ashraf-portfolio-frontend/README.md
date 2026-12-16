@@ -1,34 +1,16 @@
-# Frontend (React)
+# React + Vite
 
-## Screenshots
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Tech Stack
+Currently, two official plugins are available:
 
-- React 18 + Vite
-- react-router-dom v6 (_routing_)
-- axios (_single configured instance_)
-- TanStack React Query for all server data (_queries + mutations_)
-- Context API for auth state (_and for theme_)
-- Styling: CSS Modules
-- Icons: react-icons or lucide-react
-- Optional: react-hook-form, zod/yup, react-hot-toast / sonner, framer-motion react-markdown, a rich-text editor (_Jodit / TipTap / Quill_)
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Setup Instructions
+## React Compiler
 
-## Route Table (Public vs Protected)
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Chosen Design Direction
+## Expanding the ESLint configuration
 
-## Design Token Table
-
-## Folder Structure
-
-## 💡 Important Notes
-
-### What I would imporve with more time
-
-**Backend Repo Link:** [<u>kh-tanjim-ashraf-portfolio-backend</u>](../kh-tanjim-ashraf-portfolio-backend/README.md)
-
-**Project Repo Link:** [<u>Portfolio Website</u>](../README.md)
-
-**Live Link:**
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
