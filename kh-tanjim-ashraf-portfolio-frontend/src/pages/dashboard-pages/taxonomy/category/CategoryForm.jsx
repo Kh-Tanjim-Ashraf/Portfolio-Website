@@ -1,3 +1,7 @@
 export default function CategoryForm() {
-  return <></>;
+  return (
+    <>
+      <p>Category Form</p>
+    </>
+  );
 }

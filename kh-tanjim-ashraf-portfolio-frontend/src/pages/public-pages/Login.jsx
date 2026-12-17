@@ -1,3 +1,7 @@
 export default function Login() {
-  return <></>;
+  return (
+    <>
+      <p>Login</p>
+    </>
+  );
 }

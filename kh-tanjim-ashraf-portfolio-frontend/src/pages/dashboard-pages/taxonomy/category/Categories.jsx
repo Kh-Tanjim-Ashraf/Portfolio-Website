@@ -1,3 +1,7 @@
 export default function Categories() {
-  return <></>;
+  return (
+    <>
+      <p>Category</p>
+    </>
+  );
 }

@@ -1,3 +1,7 @@
 export default function SkillForm() {
-  return <></>;
+  return (
+    <>
+      <p>Skill Detail</p>
+    </>
+  );
 }

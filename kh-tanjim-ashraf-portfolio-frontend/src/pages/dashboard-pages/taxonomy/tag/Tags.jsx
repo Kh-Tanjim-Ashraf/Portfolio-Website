@@ -1,3 +1,7 @@
 export default function Tags() {
-  return <></>;
+  return (
+    <>
+      <p>Tags</p>
+    </>
+  );
 }

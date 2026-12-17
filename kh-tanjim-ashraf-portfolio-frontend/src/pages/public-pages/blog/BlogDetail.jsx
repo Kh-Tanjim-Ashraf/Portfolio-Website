@@ -1,3 +1,7 @@
 export default function BlogDetail() {
-  return <></>;
+  return (
+    <>
+      <p>Blog Detail</p>
+    </>
+  );
 }

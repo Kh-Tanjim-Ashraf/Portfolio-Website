@@ -1,3 +1,7 @@
 export default function ContactInbox() {
-  return <></>;
+  return (
+    <>
+      <p>Contact Inbox</p>
+    </>
+  );
 }

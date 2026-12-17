@@ -1,3 +1,7 @@
 export default function PostForm() {
-  return <></>;
+  return (
+    <>
+      <p>Post Form</p>
+    </>
+  );
 }

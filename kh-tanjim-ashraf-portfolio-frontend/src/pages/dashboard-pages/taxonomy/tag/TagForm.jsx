@@ -1,3 +1,7 @@
 export default function TagForm() {
-  return <></>;
+  return (
+    <>
+      <p>Tag Form</p>
+    </>
+  );
 }

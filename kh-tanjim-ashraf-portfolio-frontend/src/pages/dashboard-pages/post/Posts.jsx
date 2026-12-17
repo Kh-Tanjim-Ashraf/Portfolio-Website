@@ -1,3 +1,7 @@
 export default function Posts() {
-  return <></>;
+  return (
+    <>
+      <p>Posts</p>
+    </>
+  );
 }

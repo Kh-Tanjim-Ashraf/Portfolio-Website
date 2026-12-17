@@ -1,3 +1,7 @@
 export default function EducationForm() {
-  return <></>;
+  return (
+    <>
+      <p>Education Form</p>
+    </>
+  );
 }

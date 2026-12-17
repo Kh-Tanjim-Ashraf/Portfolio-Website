@@ -1,3 +1,7 @@
 export default function Experiences() {
-  return <></>;
+  return (
+    <>
+      <p>Experience</p>
+    </>
+  );
 }

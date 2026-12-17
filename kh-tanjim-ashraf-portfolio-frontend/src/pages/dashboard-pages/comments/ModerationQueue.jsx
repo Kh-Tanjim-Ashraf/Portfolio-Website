@@ -1,3 +1,7 @@
 export default function ModerationQueue() {
-  return <></>;
+  return (
+    <>
+      <p>Comments Moderation Queue</p>
+    </>
+  );
 }

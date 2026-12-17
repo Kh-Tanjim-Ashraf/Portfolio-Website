@@ -1,3 +1,7 @@
 export default function ProjectDetail() {
-  return <></>;
+  return (
+    <>
+      <p>Project Detail</p>
+    </>
+  );
 }
