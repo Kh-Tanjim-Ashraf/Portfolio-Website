@@ -31,7 +31,7 @@ export default function Navbar() {
               <li key={link.name} className="navbar-item py-4">
                 <a
                   href={link.path}
-                  className="navbar-link bg-red-500/40 p-4 rounded-xl"
+                  className="navbar-link bg-red-500/40 p-4 rounded-xl font-semibold"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}
