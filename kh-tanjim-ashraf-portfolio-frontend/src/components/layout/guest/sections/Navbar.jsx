@@ -10,8 +10,18 @@ const navLinks = [
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(true);
+  const [hover, setHover] = useState({ name: null, side: null });
 
   const toggleMenu = () => setIsOpen((prev) => !prev);
+
+  const handleMouseEnter = (e, name) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX;
+    const center = rect.left + rect.width / 2;
+    setHover({ name, side: x < center ? "left" : "right" });
+  };
+
+  const handleMouseLeave = () => setHover({ name: null, side: null });
 
   return (
     <>
@@ -27,17 +37,28 @@ export default function Navbar() {
             id="primary-navigation"
             className={`navbar-menu ${isOpen ? "block" : "hidden"} flex gap-8`}
           >
-            {navLinks.map((link) => (
-              <li key={link.name} className="navbar-item py-4">
-                <a
-                  href={link.path}
-                  className="navbar-link bg-red-500/40 p-4 rounded-xl font-semibold"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {link.name}
-                </a>
-              </li>
-            ))}
+            {navLinks.map((link) => {
+              const active = hover.name === link.name;
+              return (
+                <li key={link.name} className="navbar-item py-4">
+                  <a
+                    href={link.path}
+                    className="navbar-link relative inline-block font-semibold p-4 rounded-xl transition-colors duration-300 text-red-900 hover:text-red-700"
+                    onMouseEnter={(e) => handleMouseEnter(e, link.name)}
+                    onMouseLeave={handleMouseLeave}
+                  >
+                    {link.name}
+                    <span
+                      className="absolute bottom-0 left-0 w-full h-0.5 bg-red-600 transition-transform duration-300 ease-out"
+                      style={{
+                        transformOrigin: active ? hover.side : "center",
+                        transform: active ? "scaleX(1)" : "scaleX(0)",
+                      }}
+                    />
+                  </a>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </nav>
