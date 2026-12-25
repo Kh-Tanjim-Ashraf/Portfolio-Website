@@ -1,4 +1,4 @@
-import { Routes, Route, Navigate } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import PublicLayout from "../components/layout/guest/PageContainer";
 import Home from "../pages/public-pages/Home";
 import Login from "../pages/public-pages/Login";
@@ -30,6 +30,8 @@ import EducationList from "../pages/dashboard-pages/education/EducationList";
 import EducationForm from "../pages/dashboard-pages/education/EducationForm";
 import ModerationQueue from "../pages/dashboard-pages/comments/ModerationQueue";
 
+import AdminLoginLayout from "../components/layout/admin-login/PageContainer";
+
 export default function AppRoutes() {
   return (
     <Routes>
@@ -42,6 +44,10 @@ export default function AppRoutes() {
         <Route path="projects/:slug" element={<ProjectDetail />} />
         <Route path="blogs" element={<Blogs />} />
         <Route path="blogs/:slug" element={<BlogDetail />} />
+      </Route>
+
+      {/* Admin Login Group */}
+      <Route path="/" element={<AdminLoginLayout />}>
         <Route path="login" element={<Login />} />
       </Route>
 

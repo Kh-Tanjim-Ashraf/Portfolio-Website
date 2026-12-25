@@ -6,7 +6,7 @@ export default function PageContainer() {
   return (
     <>
       {/* Header */}
-      <header className="min-h-5">
+      <header className="sticky top-0 z-50">
         {/* Navbar */}
         <Navbar />
       </header>

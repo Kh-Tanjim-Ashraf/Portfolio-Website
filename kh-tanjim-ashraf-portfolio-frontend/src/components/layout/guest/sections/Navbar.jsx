@@ -1,12 +1,6 @@
 import { useState } from "react";
-
-const navLinks = [
-  { name: "Home", path: "/" },
-  { name: "Projects", path: "/projects" },
-  { name: "Blog", path: "/blog" },
-  { name: "About", path: "/about" },
-  { name: "Contact", path: "/contact" },
-];
+import { NavLink } from "react-router-dom";
+import { NavbarLinks } from "../../../../utils/constants";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(true);
@@ -28,21 +22,25 @@ export default function Navbar() {
       <nav className="navbar bg-red-500/20" aria-label="Main Navigation">
         <div className="navbar-wrapper bg-red-500/30 max-w-7xl mx-auto flex justify-between items-center px-4 py-2 rounded-2xl">
           {/* Brand / Logo */}
-          <a href="/" className="navbar-brand" aria-label="Homepage">
+          <NavLink
+            to={NavbarLinks[0].path}
+            className="navbar-brand"
+            aria-label="Homepage"
+          >
             BrandLogo
-          </a>
+          </NavLink>
 
           {/* Navigation Links */}
           <ul
             id="primary-navigation"
             className={`navbar-menu ${isOpen ? "block" : "hidden"} flex gap-8`}
           >
-            {navLinks.map((link) => {
+            {NavbarLinks.map((link) => {
               const active = hover.name === link.name;
               return (
                 <li key={link.name} className="navbar-item py-4">
-                  <a
-                    href={link.path}
+                  <NavLink
+                    to={link.path}
                     className="navbar-link relative inline-block font-semibold p-4 rounded-xl transition-colors duration-300 text-red-900 hover:text-red-700"
                     onMouseEnter={(e) => handleMouseEnter(e, link.name)}
                     onMouseLeave={handleMouseLeave}
@@ -55,7 +53,7 @@ export default function Navbar() {
                         transform: active ? "scaleX(1)" : "scaleX(0)",
                       }}
                     />
-                  </a>
+                  </NavLink>
                 </li>
               );
             })}
