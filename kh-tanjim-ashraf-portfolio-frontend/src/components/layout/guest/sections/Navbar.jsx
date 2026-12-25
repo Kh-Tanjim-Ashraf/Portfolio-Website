@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { NavbarLinks } from "../../../../utils/constants";
+import BrandLogo from "../../../../assets/brand-logo.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(true);
@@ -27,7 +28,7 @@ export default function Navbar() {
             className="navbar-brand"
             aria-label="Homepage"
           >
-            BrandLogo
+            <img src={BrandLogo} alt="brand-logo" className="w-20 h-20" />
           </NavLink>
 
           {/* Navigation Links */}
