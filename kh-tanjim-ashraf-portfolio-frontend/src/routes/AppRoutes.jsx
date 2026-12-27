@@ -12,7 +12,7 @@ import BlogDetail from "../pages/public-pages/blog/BlogDetail";
 import ProtectedRoute from "./ProtectedRoute";
 import DashboardLayout from "../components/layout/auth/PageContainer";
 import Profile from "../pages/dashboard-pages/Profile";
-import Dashboard from "../pages/dashboard-pages/Dashboard";
+import Dashboard from "../pages/dashboard-pages/dashboard/Dashboard";
 import Taxonomy from "../pages/dashboard-pages/taxonomy/Taxonomy";
 import Tags from "../pages/dashboard-pages/taxonomy/tag/tags";
 import TagForm from "../pages/dashboard-pages/taxonomy/tag/TagForm";
