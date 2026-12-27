@@ -13,6 +13,7 @@ import ProtectedRoute from "./ProtectedRoute";
 import DashboardLayout from "../components/layout/auth/PageContainer";
 import Profile from "../pages/dashboard-pages/Profile";
 import Dashboard from "../pages/dashboard-pages/Dashboard";
+import Taxonomy from "../pages/dashboard-pages/taxonomy/Taxonomy";
 import Tags from "../pages/dashboard-pages/taxonomy/tag/tags";
 import TagForm from "../pages/dashboard-pages/taxonomy/tag/TagForm";
 import Categories from "../pages/dashboard-pages/taxonomy/category/Categories";
@@ -56,28 +57,29 @@ export default function AppRoutes() {
         <Route path="/dashboard/" element={<DashboardLayout />}>
           <Route index element={<Dashboard />} />
           <Route path="profile" element={<Profile />} />
-          <Route path="tags" element={<Tags />} />
-          <Route path="tags/new" element={<TagForm />} />
-          <Route path="tags/:slug/edit" element={<TagForm />} />
-          <Route path="categories" element={<Categories />} />
-          <Route path="categories/new" element={<CategoryForm />} />
-          <Route path="categories/:slug/edit" element={<CategoryForm />} />
+          {/* Taxonomy */}
+          <Route path="taxonomy/">
+            <Route index element={<Taxonomy />} />
+            <Route path="tags" element={<Tags />} />
+            <Route path="tag/new" element={<TagForm />} />
+            <Route path="tag/:slug/edit" element={<TagForm />} />
+            <Route path="categories" element={<Categories />} />
+            <Route path="category/new" element={<CategoryForm />} />
+            <Route path="category/:slug/edit" element={<CategoryForm />} />
+          </Route>
           <Route path="skills" element={<Skills />} />
-          <Route path="skills/new" element={<SkillForm />} />
-          <Route path="skills/:slug/edit" element={<SkillForm />} />
+          <Route path="skill/new" element={<SkillForm />} />
+          <Route path="skill/:slug/edit" element={<SkillForm />} />
           <Route path="projects" element={<ProjectsDashboard />} />
-          <Route path="projects/new" element={<ProjectFormDashboard />} />
-          <Route
-            path="projects/:slug/edit"
-            element={<ProjectFormDashboard />}
-          />
+          <Route path="project/new" element={<ProjectFormDashboard />} />
+          <Route path="project/:slug/edit" element={<ProjectFormDashboard />} />
           <Route path="posts" element={<Posts />} />
-          <Route path="posts/new" element={<PostForm />} />
-          <Route path="posts/:slug/edit" element={<PostForm />} />
+          <Route path="post/new" element={<PostForm />} />
+          <Route path="post/:slug/edit" element={<PostForm />} />
           <Route path="contact-inbox" element={<ContactInbox />} />
           <Route path="experiences" element={<Experiences />} />
-          <Route path="experiences/new" element={<ExperienceForm />} />
-          <Route path="experiences/:id/edit" element={<ExperienceForm />} />
+          <Route path="experience/new" element={<ExperienceForm />} />
+          <Route path="experience/:id/edit" element={<ExperienceForm />} />
           <Route path="education" element={<EducationList />} />
           <Route path="education/new" element={<EducationForm />} />
           <Route path="education/:id/edit" element={<EducationForm />} />
