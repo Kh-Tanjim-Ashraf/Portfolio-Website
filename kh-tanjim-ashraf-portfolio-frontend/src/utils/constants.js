@@ -1,3 +1,14 @@
+import { faHouse } from "@fortawesome/free-solid-svg-icons";
+import { faStickyNote } from "@fortawesome/free-solid-svg-icons";
+import { faFolder } from "@fortawesome/free-solid-svg-icons";
+
+import { faStar } from "@fortawesome/free-solid-svg-icons";
+import { faBriefcase } from "@fortawesome/free-solid-svg-icons";
+import { faTags } from "@fortawesome/free-solid-svg-icons";
+import { faComment } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faUser } from "@fortawesome/free-solid-svg-icons";
+
 export const NavbarLinks = [
   { name: "Home", path: "/" },
   { name: "Projects", path: "/projects" },
@@ -13,13 +24,19 @@ export const SocialLinks = [
 ];
 
 export const DashboardSidebarLinks = [
-  { name: "Overview", path: "/dashboard" },
-  { name: "Post", path: "/dashboard/posts" },
-  { name: "Project", path: "/dashboard/projects" },
-  { name: "Skill", path: "/dashboard/skills" },
-  { name: "Experience", path: "/dashboard/experiences" },
-  { name: "Taxonomy", path: "/dashboard/taxonomy" },
-  { name: "Comments", path: "/dashboard/comment/moderation-queue" },
-  { name: "Messages", path: "/dashboard/contact-inbox" },
-  { name: "Profile", path: "/dashboard/profile" },
+  { name: "Overview", path: "/dashboard", icon: faHouse },
+  { name: "Post", path: "/dashboard/posts", icon: faStickyNote },
+  { name: "Project", path: "/dashboard/projects", icon: faFolder },
+  { name: "Skill", path: "/dashboard/skills", icon: faStar },
+  { name: "Experience", path: "/dashboard/experiences", icon: faBriefcase },
+  { name: "Taxonomy", path: "/dashboard/taxonomy", icon: faTags },
+  {
+    name: "Comments",
+    path: "/dashboard/comment/moderation-queue",
+    icon: faStickyNote,
+    faComment,
+  },
+
+  { name: "Messages", path: "/dashboard/contact-inbox", icon: faEnvelope },
+  { name: "Profile", path: "/dashboard/profile", icon: faUser },
 ];

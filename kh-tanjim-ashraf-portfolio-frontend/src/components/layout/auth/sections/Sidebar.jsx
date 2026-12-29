@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
 import { DashboardSidebarLinks } from "../../../../utils/constants";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 export default function Sidebar() {
   return (
@@ -15,7 +16,9 @@ export default function Sidebar() {
         <ul className="flex flex-col px-2 py-4 grow">
           {DashboardSidebarLinks.map((link, index) => (
             <NavLink key={index} to={link.path}>
-              <li className="py-4 rounded-xl text-sm text-slate-700 hover:text-slate-800 hover:bg-amber-600/20 transition duration-150 ease-in-out">
+              <li className="px-2 py-4 rounded-xl text-sm text-slate-700 hover:text-slate-800 hover:bg-amber-600/20 transition duration-150 ease-in-out flex items-center gap-2">
+                {/* <FontAwesomeIcon icon={faCoffee} color="#C2410C" /> */}
+                <FontAwesomeIcon icon={link?.icon} color="#C2410C" />
                 {link.name}
               </li>
             </NavLink>
