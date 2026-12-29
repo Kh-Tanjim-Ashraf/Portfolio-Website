@@ -7,7 +7,7 @@ export default function PageContainer() {
       {/* Sidebar */}
       <Sidebar />
       {/* Main */}
-      <main className="grow min-h-screen flex flex-col bg-slate-400">
+      <main className="grow min-h-screen">
         <Outlet />
       </main>
     </div>

@@ -12,8 +12,8 @@ export default function Sidebar() {
       </div>
       {/* Nav Links */}
       <ul className="flex flex-col gap-4 px-3 py-4 grow">
-        {DashboardSidebarLinks.map((link) => (
-          <NavLink to={link.path}>
+        {DashboardSidebarLinks.map((link, index) => (
+          <NavLink key={index} to={link.path}>
             <li className="text-sm text-slate-700 hover:text-slate-800 transition duration-150 ease-in-out">
               {link.name}
             </li>
