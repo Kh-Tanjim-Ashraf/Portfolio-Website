@@ -25,9 +25,9 @@ export const SocialLinks = [
 
 export const DashboardSidebarLinks = [
   { name: "Overview", path: "/dashboard", icon: faHouse },
-  { name: "Post", path: "/dashboard/posts", icon: faStickyNote },
-  { name: "Project", path: "/dashboard/projects", icon: faFolder },
-  { name: "Skill", path: "/dashboard/skills", icon: faStar },
+  { name: "Posts", path: "/dashboard/posts", icon: faStickyNote },
+  { name: "Projects", path: "/dashboard/projects", icon: faFolder },
+  { name: "Skills", path: "/dashboard/skills", icon: faStar },
   { name: "Experience", path: "/dashboard/experiences", icon: faBriefcase },
   { name: "Taxonomy", path: "/dashboard/taxonomy", icon: faTags },
   {
