@@ -1,16 +1,21 @@
-import Header from "./sections/Header";
-import SearchSort from "./sections/SearchSort";
+import PostListRecordLayout from "../../../components/layout/crud/RecordList/PageContainer";
 import PostTable from "./sections/PostTable";
 
 export default function Posts() {
+  const postStatusOptions = [
+    { name: "Status", value: "status" },
+    { name: "Draft", value: "draft" },
+    { name: "Published", value: "published" },
+  ];
+
   return (
-    <div className="p-8 flex flex-col gap-8">
-      {/* Header */}
-      <Header />
-      {/* Search/Sort Section */}
-      <SearchSort />
+    <PostListRecordLayout
+      heading="Posts"
+      selectOptions={postStatusOptions}
+      newRecordBtnValue="New Post"
+    >
       {/* Post Table */}
       <PostTable />
-    </div>
+    </PostListRecordLayout>
   );
 }

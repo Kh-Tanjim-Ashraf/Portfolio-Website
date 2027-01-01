@@ -91,7 +91,7 @@ export default function PostTable() {
   return (
     <div className="bg-slate-500/20 rounded-2xl">
       <div className="wrapper p-4 border border-neutral-500/30 rounded-2xl">
-        <table class="table-auto bg-slate-500/30 w-full rounded-2xl">
+        <table className="table-auto bg-slate-500/30 w-full rounded-2xl">
           <thead>
             <tr className="border-b border-neutral-500/30">
               <th className="text-start pl-8 pt-6 pb-4">#</th>
@@ -103,8 +103,8 @@ export default function PostTable() {
             </tr>
           </thead>
           <tbody>
-            {posts.map((post) => (
-              <tr className="border-b border-neutral-500/30">
+            {posts.map((post, index) => (
+              <tr key={index} className="border-b border-neutral-500/30">
                 <td className="pl-8 py-2">{post.id}.</td>
                 <td className="py-2">{post.title}</td>
                 <td className="py-2">{post.status}</td>
@@ -120,7 +120,7 @@ export default function PostTable() {
           </tbody>
           <tfoot>
             <tr className="w-full">
-              <td colspan="5" className="px-8 py-6 text-slate-700 text-sm">
+              <td colSpan="5" className="px-8 py-6 text-slate-700 text-sm">
                 Showing 1 to 12 of 32 posts
               </td>
               <td className="px-8 py-6">
