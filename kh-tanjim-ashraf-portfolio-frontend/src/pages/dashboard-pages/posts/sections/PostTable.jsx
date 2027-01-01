@@ -1,3 +1,5 @@
+import Button from "../../../../components/ui/Button";
+
 export default function PostTable() {
   const posts = [
     {
@@ -92,23 +94,23 @@ export default function PostTable() {
         <table class="table-auto bg-slate-500/30 w-full rounded-2xl">
           <thead>
             <tr className="border-b border-neutral-500/30">
-              <th className="text-start pl-4 pt-4 pb-2">#</th>
-              <th className="text-start pt-4 pb-2">Title</th>
-              <th className="text-start pt-4 pb-2">Status</th>
-              <th className="text-start pt-4 pb-2">Views</th>
-              <th className="text-start pt-4 pb-2">Comments</th>
-              <th className="text-end pr-4 pt-4 pb-2">Actions</th>
+              <th className="text-start pl-8 pt-6 pb-4">#</th>
+              <th className="text-start pt-6 pb-4">Title</th>
+              <th className="text-start pt-6 pb-4">Status</th>
+              <th className="text-start pt-6 pb-4">Views</th>
+              <th className="text-start pt-6 pb-4">Comments</th>
+              <th className="text-end pr-8 pt-6 pb-4">Actions</th>
             </tr>
           </thead>
           <tbody>
             {posts.map((post) => (
               <tr className="border-b border-neutral-500/30">
-                <td className="pl-4 py-2">{post.id}.</td>
+                <td className="pl-8 py-2">{post.id}.</td>
                 <td className="py-2">{post.title}</td>
                 <td className="py-2">{post.status}</td>
                 <td className="py-2">{post.views}</td>
                 <td className="py-2">{post.comments}</td>
-                <td className="pr-4 flex justify-end gap-2">
+                <td className="pr-8 flex justify-end gap-2">
                   <span>toggle</span>
                   <span>edit</span>
                   <span>delete</span>
@@ -118,10 +120,19 @@ export default function PostTable() {
           </tbody>
           <tfoot>
             <tr className="w-full">
-              <td colspan="5" className="p-4">
-                table footer
+              <td colspan="5" className="px-8 py-6 text-slate-700 text-sm">
+                Showing 1 to 12 of 32 posts
               </td>
-              <td className="p-4 text-end">pagination</td>
+              <td className="px-8 py-6">
+                <div className="flex justify-end items-center gap-4">
+                  <Button className="px-4 py-2 text-sm border cursor-pointer rounded-lg disabled:cursor-not-allowed border-slate-300 hover:bg-sky-800 hover:border-sky-800 hover:text-white transition-all">
+                    Prev
+                  </Button>
+                  <Button className="px-4 py-2 text-sm border cursor-pointer rounded-lg disabled:cursor-not-allowed border-slate-300 hover:bg-sky-800 hover:border-sky-800 hover:text-white transition-all">
+                    Next
+                  </Button>
+                </div>
+              </td>
             </tr>
           </tfoot>
         </table>
