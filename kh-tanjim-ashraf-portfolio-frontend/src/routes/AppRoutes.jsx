@@ -14,9 +14,9 @@ import DashboardLayout from "../components/layout/auth/PageContainer";
 import Profile from "../pages/dashboard-pages/Profile";
 import Dashboard from "../pages/dashboard-pages/dashboard/Dashboard";
 import Taxonomy from "../pages/dashboard-pages/taxonomy/Taxonomy";
-import Tags from "../pages/dashboard-pages/taxonomy/tag/tags";
+// import Tags from "../pages/dashboard-pages/taxonomy/tag/tags";
 import TagForm from "../pages/dashboard-pages/taxonomy/tag/TagForm";
-import Categories from "../pages/dashboard-pages/taxonomy/category/Categories";
+// import Categories from "../pages/dashboard-pages/taxonomy/sections/CategoryTable";
 import CategoryForm from "../pages/dashboard-pages/taxonomy/category/CategoryForm";
 import Skills from "../pages/dashboard-pages/skills/Skills";
 import SkillForm from "../pages/dashboard-pages/skills/SkillForm";
@@ -60,10 +60,10 @@ export default function AppRoutes() {
           {/* Taxonomy */}
           <Route path="taxonomy/">
             <Route index element={<Taxonomy />} />
-            <Route path="tags" element={<Tags />} />
+            {/* <Route path="tags" element={<Tags />} /> */}
             <Route path="tag/new" element={<TagForm />} />
             <Route path="tag/:slug/edit" element={<TagForm />} />
-            <Route path="categories" element={<Categories />} />
+            {/* <Route path="categories" element={<Categories />} /> */}
             <Route path="category/new" element={<CategoryForm />} />
             <Route path="category/:slug/edit" element={<CategoryForm />} />
           </Route>
