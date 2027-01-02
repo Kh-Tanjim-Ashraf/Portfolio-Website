@@ -2,18 +2,19 @@ import SkillListRecordLayout from "../../../components/layout/crud/RecordList/Pa
 import SkillTable from "./sections/SkillTable";
 
 export default function Projects() {
-  const projectCategoryOptions = [
-    { name: "Web", value: "web" },
-    { name: "Mobile", value: "mobile" },
-    { name: "API", value: "api" },
-    { name: "ML", value: "ml" },
-    { name: "Other", value: "other" },
+  const skillCategoryOptions = [
+    { name: "Frontend", value: "frontend" },
+    { name: "Backend", value: "backend" },
+    { name: "Database", value: "database" },
+    { name: "DevOps", value: "devops" },
+    { name: "Enterprise", value: "enterprise" },
+    { name: "AI/ML", value: "ai/ml" },
   ];
 
   return (
     <SkillListRecordLayout
       heading="Skills"
-      selectOptions={projectCategoryOptions}
+      selectOptions={skillCategoryOptions}
       newRecordBtnValue="New Skills"
     >
       {/* Skill Table */}
